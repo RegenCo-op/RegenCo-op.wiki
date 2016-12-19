@@ -1,4 +1,4 @@
-This guide will be a step-by-step on how to create an article in and publish it to the website using GitHub.
+This guide will be a step-by-step manual on how to create an article in and publish it to the website using GitHub.
 
 ## Write an Article
 
@@ -16,7 +16,7 @@ Before you start writing the article, it would be a good idea to brush up on the
 
 3. Write the article. **Do not worry about pictures for now.**
   1. First, fill out the section in the top.
-    - **Ingore the first line that says layout: article**
+    - **Ignore the first line that says layout: article**
     - Delete the text that says "Article Title Goes Here" and fill it in with your article's title.
     - Delete the text that says "Unique-Article-Permalink-Goes-Here" and replace it with a phrase that is unique. **No spaces are allowed. Only letters (a-z), numbers (0-9), and dash(-) are allowed**. The easiest thing would be your article's title, replacing the spaces with dashes. The most important thing is that it **doesn't share a permalink with another article**.  
 **_Make a note of what you typed here, as we will use it later, as follows:_** `Your-Permalink-Here`
@@ -41,8 +41,31 @@ Before you start writing the article, it would be a good idea to brush up on the
     2. Make sure to replace `Your-Permalink-Here` with the same permalink text you used in step 3.
     3. Make sure to replace `Your-Image-Here.ext` with the image filename, and **don't forget to use the right filename extension**.
 
-## Submit Your Article to GitHub
+## Set Up a New Fork
 
-By now you should have your article written and named: `Your-Permalink-Here.md` along with your images folder named: `Your-Permalink-Here`. You are ready to submit your article to GitHub.
+**Note:** You only need to follow these steps one time; In the future you can skip to the [next section](#submit-your-article-to-github).
 
 1. Either [sign into github](https://github.com/login) or [make a new account](https://github.com/join).
+2. Please complete the [forking guide by GitHub](https://guides.github.com/activities/forking/). This guide is the basis of how someone can contribute to the website. 
+3. Once you have completed the guide, do it again, except use [the RegenCo-op repository](https://github.com/RegenCo-op/RegenCo-op/tree/master/docs) instead of the Spoon-Knife repository.
+
+## Submit Your Article to GitHub
+
+By now you should have your article written and named: `Your-Permalink-Here.md` along with your images folder named: `Your-Permalink-Here`. You should also have forked the RegenCo-op repository and have a cloned copy of it, too.
+
+1. Making and Pushing Changes:
+  1. Open the RegenCo-op project folder (it will be wherever you saved it on your desktop during step 3 of setting up a new fork).
+  2. Move the article file to the docs/_articles folder.
+  3. Move the images folder to the docs/images folder.
+  4. Edit the article layout:
+    1. Open the docs/_data folder.
+    2. Open the article_layout.yml file with a text editor.
+    3. Following the directions in that file, type `Your-Permalink-Here` in whichever category you wish. If you want to make a new category, follow the given layout.
+    4. Save and close the article_layout.yml file.
+  5. Open the Github for Desktop application.
+  6. When you’re ready to submit your changes, type up a commit summary in GitHub for Desktop, and click Commit. Right now, you’ve essentially told Git, “Okay, I’ve taken a snapshot of my changes!” You can continue to make more changes, and take more commit snapshots. When you’re ready to push your changes up to GitHub.com, click on the Sync button, which is right above your list of changes.
+2. Making a Pull Request:  
+At last, you’re ready to propose changes into the main project!
+  1. Go to your forked repository. It will be at: `https://github.com/<your_username>/RegenCo-op`
+  2. You’ll see a banner indicating that you’ve recently pushed a new branch, and that you can submit this branch “upstream,” to the original repository. Clicking on Compare and Pull Request sends you to a discussion page, where you can enter a title and optional description. It’s important to provide as much useful information and a rationale for why you’re making this Pull Request in the first place.
+  3. Click on Create Pull Request to propose your new article.
