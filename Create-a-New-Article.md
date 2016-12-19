@@ -27,7 +27,7 @@ Before you start writing the article, it would be a good idea to brush up on the
   3. Save the article, and rename it to the same permalink text you used in step 3. It will look like:  
 `Your-Permalink-Here.md`
 
-4. Using images:  **Skip to the next step if you _do not_ want to use any pictures**.
+4. Using images: <br/>**Skip to the next step if you _do not_ want to use any pictures**.
   1. Prepare the images:
     1. Make sure pictures you want to use are copyright free or are your own original work.
     2. Rename the files so that they **do not contain any spaces**.
@@ -35,8 +35,7 @@ Before you start writing the article, it would be a good idea to brush up on the
     4. [Compress the files here](https://compressor.io/). Compressed images make the page load faster and improve user experience.
     5. Put all the images you want to use in a folder on your desktop. Name the folder the same as your permalink:  
 `Your-Permalink-Here`
-  2. Insert the images into the document:  
-**Note: _Images you use here won't appear in any previews_**
+  2. Insert the images into the document: <br/>**Note: _Images you use here won't appear in any previews_**
     1. Using the markdown format, insert the images into the article wherever you want. The format you use will look like this: `![image description](/images/Your-Permalink-Here/Your-Image-Here.ext)`
     2. Make sure to replace `Your-Permalink-Here` with the same permalink text you used in step 3.
     3. Make sure to replace `Your-Image-Here.ext` with the image filename, and **don't forget to use the right filename extension**.
