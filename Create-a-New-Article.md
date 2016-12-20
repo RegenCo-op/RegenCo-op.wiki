@@ -6,8 +6,8 @@ Before you start writing the article, it would be a good idea to brush up on the
 
 ***
 
-1. Download and rename the template article:
-  1. Right click on the following link and click save link as... to save it to your desktop. [ArticleTemplate.md](https://github.com/RegenCo-op/RegenCo-op/raw/master/docs/_articles/ArticleTemplate.md)
+1. Download the template article:
+  - Right click on the following link and click save link as... to save it to your desktop. [ArticleTemplate.md](https://github.com/RegenCo-op/RegenCo-op/raw/master/docs/_articles/ArticleTemplate.md)
 
 2. Open the file from step 1 in your favorite Markdown editor (a good online editor is [StackEdit](https://stackedit.io/editor)).
   - Using Stack Edit, for example, click on the "**#**" in the upper left corner.
@@ -24,7 +24,7 @@ Before you start writing the article, it would be a good idea to brush up on the
     - Make a note of where you want to put a picture, if any, but do not worry about how to insert it for now.
     - Keep in mind the [[article formatting guidelines|Article Formatting]].
     - Also remember to refer to the [Kramdown reference guide](https://kramdown.gettalong.org/quickref.html) if the text isn't formatting the way you want it to.
-  3. Save the article, and rename it to the same permalink text you used in step 3. It will look like:  
+  3. Save the article, and rename it to the same permalink text you used in step 3. It will look like this:  
 `Your-Permalink-Here.md`
 
 4. Using images: <br/>**Skip to the next step if you _do not_ want to use any pictures**.
